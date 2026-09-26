@@ -58,6 +58,8 @@ Tests verify:
 
 This is a static site — simply deploy the contents to any static hosting service (GitHub Pages, Netlify, Vercel, etc.).
 
+For computer replacement, AI assistant replacement, GitHub reconnection, or Vercel recovery, see [`WEBSITE-RECOVERY-GUIDE.md`](WEBSITE-RECOVERY-GUIDE.md).
+
 ## Course Links
 
 - Free Course: https://meaningfulideas.newzenler.com/fp/guiding-without-controlling-free-course
