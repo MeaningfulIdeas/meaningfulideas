@@ -380,6 +380,33 @@ img {
   animation: fadeIn 0.8s ease 0.2s both;
 }
 
+.hero-course {
+  min-width: 0;
+  padding: clamp(16px, 3vw, 28px);
+  background: linear-gradient(135deg, var(--sage), var(--sage-light));
+  text-align: center;
+}
+
+.hero-course h2 {
+  color: var(--forest-dark);
+  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+}
+
+.hero-course p {
+  color: var(--text-light);
+}
+
+.hero-course iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 16px 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--forest-dark);
+}
+
 .hero-image > div {
   transition: transform 0.5s ease;
 }
